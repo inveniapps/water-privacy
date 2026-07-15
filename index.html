@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Inveni Water</title>
+<style>
+  :root {
+    --water: #0093D5;
+    --water-dark: #007099;
+    --water-light: #E8F5FC;
+    --ink: #10161A;
+    --ink-soft: #47555E;
+    --paper: #FBFDFF;
+    --line: #DCE8EF;
+    --radius: 14px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 22px 80px;
+  }
+
+  header.masthead {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 22px;
+    border-bottom: 2px solid var(--water);
+    margin-bottom: 8px;
+  }
+
+  .drop {
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+  }
+
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .brand-name { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+  .brand-sub { font-size: 13px; color: var(--ink-soft); }
+
+  /* Language toggle */
+  .lang-toggle {
+    margin-left: auto;
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .lang-toggle button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--ink-soft);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 15px;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: var(--water);
+    color: #fff;
+  }
+  .lang-toggle button:focus-visible {
+    outline: 2px solid var(--water-dark);
+    outline-offset: -2px;
+  }
+
+  h1 {
+    font-size: 30px;
+    letter-spacing: -0.02em;
+    margin: 28px 0 4px;
+  }
+
+  .updated {
+    color: var(--ink-soft);
+    font-size: 14px;
+    margin: 0 0 28px;
+  }
+
+  .callout {
+    background: var(--water-light);
+    border: 1px solid #C4E4F4;
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    margin: 0 0 30px;
+    font-size: 16px;
+  }
+  .callout strong { color: var(--water-dark); }
+
+  h2 {
+    font-size: 20px;
+    letter-spacing: -0.01em;
+    margin: 34px 0 10px;
+    padding-top: 6px;
+  }
+
+  p { margin: 0 0 14px; }
+
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+
+  a { color: var(--water-dark); text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: var(--water); }
+
+  .contact-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .contact-card p { margin: 4px 0; }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-size: 14px;
+    text-align: center;
+  }
+
+  [data-lang-content] { display: none; }
+  [data-lang-content].visible { display: block; }
+
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    h1 { font-size: 25px; }
+    .brand-sub { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <svg class="drop" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M24 3C24 3 8 21 8 31a16 16 0 1 0 32 0C40 21 24 3 24 3Z" fill="#CDE9FF"/>
+      <path d="M24 40a9 9 0 0 1-9-9c0-1 .8-1.8 1.8-1.8S18.6 30 18.6 31A5.4 5.4 0 0 0 24 36.4c1 0 1.8.8 1.8 1.8S25 40 24 40Z" fill="#0093D5"/>
+      <path d="M40 31a16 16 0 0 1-32 0c0-2 .7-4.4 1.8-6.9C13 27 18 29 24 29s11-2 14.2-4.9C39.3 26.6 40 29 40 31Z" fill="#0093D5" fill-opacity="0.85"/>
+    </svg>
+    <div class="brand-text">
+      <span class="brand-name">Inveni Water</span>
+      <span class="brand-sub" data-lang-content="en">Privacy Policy</span>
+      <span class="brand-sub" data-lang-content="pt">Política de Privacidade</span>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+      <button id="btn-pt" onclick="setLang('pt')">PT</button>
+    </div>
+  </header>
+
+  <!-- ================= ENGLISH ================= -->
+  <main data-lang-content="en" class="visible">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: July 15, 2026</p>
+
+    <div class="callout">
+      <strong>Short version:</strong> Inveni Water keeps your data on your device. We don't have accounts, we don't run ads, and we don't collect or sell your personal information.
+    </div>
+
+    <p>This Privacy Policy explains how the Inveni Water app ("the app", "we", "us") handles information. Inveni Water is a water-intake tracker made by Inveni. By using the app, you agree to this policy.</p>
+
+    <h2>Information we collect</h2>
+    <p>We designed the app to work without collecting your personal data. Specifically:</p>
+    <ul>
+      <li><strong>No account, no sign-in.</strong> You don't create a profile or give us an email to use the app.</li>
+      <li><strong>Your hydration data stays on your device.</strong> The water you log, your daily goal, your weight (if you enter it to calculate a goal), your containers, and your reminder settings are stored locally on your phone. This information is not sent to us or to any server.</li>
+      <li><strong>No analytics or tracking.</strong> We don't use invasive analytics, advertising IDs, or third-party trackers inside the app.</li>
+    </ul>
+
+    <h2>Permissions the app uses</h2>
+    <ul>
+      <li><strong>Notifications:</strong> used only to send you the water reminders you turn on. You can disable them at any time in the app or in your system settings.</li>
+      <li><strong>Ignore battery optimizations (optional):</strong> if you choose to allow it, this only helps your reminders keep working reliably on phones that aggressively close background apps. It doesn't grant us access to any data.</li>
+    </ul>
+    <p>The app does not request access to your location, contacts, camera, or physical activity.</p>
+
+    <h2>Purchases</h2>
+    <p>The app is free. It offers an optional one-time "Support" purchase (and optional tips) that unlock cosmetic extras and help keep Inveni apps free and ad-free. These purchases are processed by <strong>Google Play Billing</strong>. We never see or store your payment details — those are handled entirely by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+    <h2>Optional health integration</h2>
+    <p>If a future version of the app offers to write your hydration data to a health platform on your device (such as Health Connect), that only happens if you explicitly enable it. That data is shared with the platform you chose, on your device, under that platform's own privacy terms — not with us.</p>
+
+    <h2>Children's privacy</h2>
+    <p>The app is not directed at children and does not knowingly collect personal information from anyone, including children.</p>
+
+    <h2>Data security and deletion</h2>
+    <p>Because your data lives on your device, deleting it is fully in your control: you can remove individual entries in the app, or uninstall the app to erase all locally stored data. We hold no copy to delete on our side.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. When we do, we'll change the "Last updated" date above. Significant changes may also be noted in the app.</p>
+
+    <h2>Contact</h2>
+    <div class="contact-card">
+      <p>Questions about this policy? Reach us at:</p>
+      <p><strong>Email:</strong> <a href="mailto:inveniapps@gmail.com">inveniapps@gmail.com</a></p>
+      <p><strong>X:</strong> <a href="https://x.com/InveniApps" target="_blank" rel="noopener">@InveniApps</a></p>
+    </div>
+  </main>
+
+  <!-- ================= PORTUGUÊS ================= -->
+  <main data-lang-content="pt">
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 15 de julho de 2026</p>
+
+    <div class="callout">
+      <strong>Versão curta:</strong> o Inveni Water mantém seus dados no seu aparelho. Não temos cadastro, não exibimos anúncios e não coletamos nem vendemos suas informações pessoais.
+    </div>
+
+    <p>Esta Política de Privacidade explica como o aplicativo Inveni Water ("o app", "nós") lida com informações. O Inveni Water é um registrador de consumo de água feito pela Inveni. Ao usar o app, você concorda com esta política.</p>
+
+    <h2>Informações que coletamos</h2>
+    <p>O app foi projetado para funcionar sem coletar seus dados pessoais. Especificamente:</p>
+    <ul>
+      <li><strong>Sem cadastro, sem login.</strong> Você não cria um perfil nem informa um e-mail para usar o app.</li>
+      <li><strong>Seus dados de hidratação ficam no seu aparelho.</strong> A água que você registra, sua meta diária, seu peso (se você informar para calcular a meta), seus recipientes e as configurações de lembrete são salvos localmente no seu celular. Essas informações não são enviadas para nós nem para nenhum servidor.</li>
+      <li><strong>Sem analytics ou rastreamento.</strong> Não usamos analytics invasivos, identificadores de publicidade ou rastreadores de terceiros dentro do app.</li>
+    </ul>
+
+    <h2>Permissões que o app usa</h2>
+    <ul>
+      <li><strong>Notificações:</strong> usadas apenas para enviar os lembretes de água que você ativar. Você pode desativá-las a qualquer momento no app ou nas configurações do sistema.</li>
+      <li><strong>Ignorar otimização de bateria (opcional):</strong> se você optar por permitir, isso serve apenas para os lembretes continuarem funcionando de forma confiável em celulares que fecham apps em segundo plano de forma agressiva. Não nos dá acesso a nenhum dado.</li>
+    </ul>
+    <p>O app não solicita acesso à sua localização, contatos, câmera ou atividade física.</p>
+
+    <h2>Compras</h2>
+    <p>O app é gratuito. Ele oferece uma compra única opcional de "Apoiar" (e gorjetas opcionais) que liberam extras cosméticos e ajudam a manter os apps da Inveni grátis e sem anúncios. Essas compras são processadas pelo <strong>Google Play Billing</strong>. Nós nunca vemos nem armazenamos seus dados de pagamento — eles são tratados inteiramente pelo Google, sob a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+
+    <h2>Integração opcional com saúde</h2>
+    <p>Se uma versão futura do app oferecer gravar seus dados de hidratação em uma plataforma de saúde do seu aparelho (como o Health Connect), isso só acontece se você habilitar explicitamente. Esses dados são compartilhados com a plataforma que você escolheu, no seu aparelho, sob os termos de privacidade dessa plataforma — não conosco.</p>
+
+    <h2>Privacidade de crianças</h2>
+    <p>O app não é direcionado a crianças e não coleta intencionalmente informações pessoais de ninguém, incluindo crianças.</p>
+
+    <h2>Segurança e exclusão de dados</h2>
+    <p>Como seus dados ficam no seu aparelho, apagá-los está totalmente sob seu controle: você pode remover registros individuais no app ou desinstalar o app para apagar todos os dados salvos localmente. Não guardamos nenhuma cópia para excluir do nosso lado.</p>
+
+    <h2>Alterações nesta política</h2>
+    <p>Podemos atualizar esta política de tempos em tempos. Quando isso acontecer, mudaremos a data de "Última atualização" acima. Mudanças significativas também podem ser avisadas no app.</p>
+
+    <h2>Contato</h2>
+    <div class="contact-card">
+      <p>Dúvidas sobre esta política? Fale com a gente:</p>
+      <p><strong>E-mail:</strong> <a href="mailto:inveniapps@gmail.com">inveniapps@gmail.com</a></p>
+      <p><strong>X:</strong> <a href="https://x.com/InveniApps" target="_blank" rel="noopener">@InveniApps</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <span data-lang-content="en" class="visible">© 2026 Inveni · Free, ad-free apps 💚</span>
+    <span data-lang-content="pt">© 2026 Inveni · Apps grátis, sem anúncios 💚</span>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+    document.querySelectorAll('[data-lang-content]').forEach(function (el) {
+      el.classList.toggle('visible', el.getAttribute('data-lang-content') === lang);
+    });
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+    try { localStorage.setItem('inveni-lang', lang); } catch (e) {}
+  }
+
+  // escolhe idioma inicial: preferência salva > idioma do navegador > inglês
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('inveni-lang'); } catch (e) {}
+    var initial = saved || (navigator.language && navigator.language.toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
+    setLang(initial);
+  })();
+</script>
+</body>
+</html>
